@@ -1,0 +1,38 @@
+/* ID selector (#) */
+
+
+#one{
+    color:blue;
+}
+
+#two{
+    color:aqua;
+}
+/* class selector */
+
+
+.ai{
+    color: red;
+}
+
+.ml{
+    color:darkblue;
+}
+
+.cse{
+    color:brown;
+}
+
+.dsit{
+    color:yellow;
+}
+
+#menakshi{
+    color: red;
+}
+
+#something{
+    color:green;
+}
+
+
